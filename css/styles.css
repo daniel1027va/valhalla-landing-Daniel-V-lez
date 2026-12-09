@@ -1,0 +1,26 @@
+:root {
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+  --radius-pill: 999px;
+  --radius-card: 24px;
+  --font-main: 'Inter', sans-serif;
+  --max-width: 1200px;
+  --gutter: 1.25rem;
+  --section-space: 4rem;
+  --line: color-mix(in srgb, var(--color-text) 15%, transparent);
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-weight: 400;
+  line-height: 1.6;
+}
