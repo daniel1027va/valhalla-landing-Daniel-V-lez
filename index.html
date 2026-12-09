@@ -21,7 +21,14 @@
 
       
       <nav class="main-nav" aria-label="Principal">
-        
+        <input type="checkbox" id="nav-toggle" class="main-nav__checkbox visually-hidden" aria-label="Abrir o cerrar el menú">
+       
+        <label for="nav-toggle" class="main-nav__button" aria-hidden="true">
+         
+          <span>Menú</span>
+         
+          <span class="main-nav__bars"></span>
+        </label>
         <ul class="main-nav__list">
           <li><a class="main-nav__link main-nav__link--active" href="#home">Inicio</a></li>
           <li><a class="main-nav__link" href="#about">Nosotros</a></li>
